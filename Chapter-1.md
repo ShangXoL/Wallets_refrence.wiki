@@ -5,3 +5,5 @@ Welcome to the WalletDownloadUrl wiki!
 比特币：https://bitcoin.org/en/download
 
 莱特币：https://litecoin.org/cn/
+
+tether（usdt）：http://www.omnilayer.org/download.html
