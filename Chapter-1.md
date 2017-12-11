@@ -7,3 +7,5 @@ Welcome to the WalletDownloadUrl wiki!
 莱特币：https://litecoin.org/cn/
 
 tether（usdt）：http://www.omnilayer.org/download.html
+
+qtum: https://github.com/qtumproject/qtum/releases
