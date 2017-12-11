@@ -7,6 +7,6 @@ cat << ! >> ~/.bashrc
 > export GOPATH=\$HOME/gopath
 > export PATH=\$GOPATH:\$GOPATH/bin:\$PATH
 > !
-source ~/.bashrc # To reload the settings and get the newly set ones # Or open
+（需要重新打开窗口）source ~/.bashrc # To reload the settings and get the newly set ones # Or open
 
 apt-get install git-core
