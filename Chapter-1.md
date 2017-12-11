@@ -9,3 +9,5 @@ Welcome to the WalletDownloadUrl wiki!
 tether（usdt）：http://www.omnilayer.org/download.html
 
 qtum: https://github.com/qtumproject/qtum/releases
+
+hsr(h.cash/hshare): https://github.com/HcashOrg/hcashd
