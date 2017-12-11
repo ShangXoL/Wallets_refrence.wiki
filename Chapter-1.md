@@ -10,6 +10,6 @@ tether（usdt）：http://www.omnilayer.org/download.html
 
 qtum: https://github.com/qtumproject/qtum/releases
 
-hsr(h.cash/hshare): https://github.com/HcashOrg/hcashd
+hsr(h.cash/hshare): https://github.com/HcashOrg/hcashwallet
 
 bitcoin cash :https://download.bitcoinabc.org/0.16.1/linux/
