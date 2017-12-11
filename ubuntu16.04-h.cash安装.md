@@ -1,3 +1,5 @@
+https://github.com/HcashOrg/hcashd 
+
 更新源：sudo apt-get update
 
 环境变量配置
