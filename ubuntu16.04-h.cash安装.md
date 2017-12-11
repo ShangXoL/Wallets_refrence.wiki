@@ -6,3 +6,5 @@ cat << ! >> ~/.bashrc
 > export PATH=\$GOPATH:\$GOPATH/bin:\$PATH
 > !
 source ~/.bashrc # To reload the settings and get the newly set ones # Or open
+
+apt-get install git-core
