@@ -10,3 +10,5 @@ cat << ! >> ~/.bashrc
 （需要重新打开窗口）source ~/.bashrc # To reload the settings and get the newly set ones # Or open
 
 apt-get install git-core
+
+整个安装可能问题较多，请耐心
