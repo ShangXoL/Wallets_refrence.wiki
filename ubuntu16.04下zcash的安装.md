@@ -1,4 +1,4 @@
-https://github.com/zcash/zcash/wiki/1.0-User-Guide
+下载zcash linux系统安装包，解压后在bin目录下运行命令
 
 安装成功之后，运行命令，如果提示：
 ./zcashd: error while loading shared libraries: libgomp.so.1: cannot open shared object file: No such file or directory
@@ -10,6 +10,3 @@ On Ubuntu Trusty, if your version is too old then you can install gcc/g++ 4.9 as
 $ sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 $ sudo apt-get update
 $ sudo apt-get install g++-4.9
-
-
-安装时间比较长，安装之后命令行在src下
